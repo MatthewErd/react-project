@@ -1,5 +1,6 @@
 import './App.css'
 import reactLogo from './assets/react.svg'
+import About from './pages/About'
 
 function App() {
 
@@ -28,6 +29,8 @@ function App() {
       <p>My favorite color is {favoriteColor}.</p>
 
       <img src={reactLogo} alt="React logo" width="300" />
+
+      <About />
     </div>
   );
 }
