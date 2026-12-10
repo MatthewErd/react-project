@@ -1,5 +1,5 @@
 import './App.css'
-import soccerImage from './assets/soccer.jpg'
+import reactLogo from './assets/react.svg'
 
 function App() {
 
@@ -13,7 +13,7 @@ function App() {
 
       <h2>My name is {yourName}</h2>
 
-      <p>I’m learning React in {currentYear}.</p>
+      <p>I'm learning React in {currentYear}.</p>
 
       <p>This is my first React component!</p>
 
@@ -27,7 +27,7 @@ function App() {
 
       <p>My favorite color is {favoriteColor}.</p>
 
-      <img src={soccerImage} alt="Soccer" width="300" />
+      <img src={reactLogo} alt="React logo" width="300" />
     </div>
   );
 }
