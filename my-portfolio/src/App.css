@@ -182,3 +182,67 @@
     border-right-color: var(--border);
   }
 }
+header {
+  background-color: #17365d;
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin: 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.card {
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px lightgray;
+  padding: 20px;
+  margin: 10px;
+  text-align: center;
+  width: 200px;
+  background-color: white;
+}
+
+.card-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-family: Arial, sans-serif;
+  color: #17365d;
+  margin: 10px;
+}
+
+.card-text {
+  font-family: Arial, sans-serif;
+  color: #555;
+}
+
+#home {
+  text-align: center;
+}
+
+#home ul {
+  list-style-position: inside;
+  padding: 0;
+}

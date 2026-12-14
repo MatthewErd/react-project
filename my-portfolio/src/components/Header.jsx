@@ -1,4 +1,15 @@
 function Header() {
   return (
-    <header className="bg-gray-900 text-white py-4">
-        <nav> classNames  </nav>
+    <header>
+      <h1>Matthew's Portfolio</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <hr />
+    </header>
+  );
+}
+
+export default Header;
