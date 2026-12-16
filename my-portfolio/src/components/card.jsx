@@ -1,13 +1,15 @@
-function Card(props) {
+function Card() {
+  const title = "Student";
+  const description = "I am learning React.";
+  const emoji = "💻";
+
   return (
     <div className="card">
-      <img
-        className="card-image"
-        src={props.image}
-        alt={props.title}
-      />
-      <h2 className="card-title">{props.title}</h2>
-      <p className="card-text">{props.description}</p>
+      <div style={{ fontSize: "50px" }}>
+        {emoji}
+      </div>
+      <h2>{title}</h2>
+      <p>{description}</p>
     </div>
   );
 }

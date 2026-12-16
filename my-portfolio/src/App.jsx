@@ -1,59 +1,28 @@
 import './App.css'
-import reactLogo from './assets/react.svg'
-import About from './pages/About'
 import Header from './components/Header'
+import Footer from './components/Footer'
+import Food from './components/Food'
 import Card from './components/Card'
+import AboutMeCard from './components/AboutMeCard'
+import InterestCard from './components/InterestCard'
 
 function App() {
-  const yourName = "Matthew Erdenebat";
-  const currentYear = 2026;
-  const favoriteColor = "Blue";
-
   return (
     <div id="home">
       <Header />
 
-      <h1>Hello, React!</h1>
-      <h2>My name is {yourName}</h2>
-      <p>I'm learning React in {currentYear}.</p>
-      <p>This is my first React component!</p>
+      <Food />
 
-      <h2>Things I'm excited to build with React:</h2>
+      <Card />
+      <Card />
+      <Card />
 
-      <ul>
-        <li>A soccer game</li>
-        <li>A personal website</li>
-        <li>A sports statistics tracker</li>
-      </ul>
+      <br />
 
-      <p>My favorite color is {favoriteColor}.</p>
-      <img src={reactLogo} alt="React logo" width="80" />
+      <AboutMeCard />
+      <InterestCard />
 
-      <div id="about">
-        <About />
-      </div>
-
-      <h2 id="projects">My Projects</h2>
-
-      <div className="card-container">
-        <Card
-          image={reactLogo}
-          title="Soccer Game"
-          description="A game where you can play soccer."
-        />
-
-        <Card
-          image={reactLogo}
-          title="Personal Website"
-          description="A website about me and my interests."
-        />
-
-        <Card
-          image={reactLogo}
-          title="Sports Tracker"
-          description="An app that tracks player statistics."
-        />
-      </div>
+      <Footer />
     </div>
   );
 }
